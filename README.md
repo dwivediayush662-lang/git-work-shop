@@ -1,2 +1,3 @@
 # git-work-shop
-Enter your name here
+Ayush Dwivedi
+Yash Prajapati
